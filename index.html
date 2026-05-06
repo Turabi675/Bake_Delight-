@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bake Delight | Premium Chocolate & Home Bakery</title>
+    <meta name="description" content="Handcrafted Treats Delivered to Your Doorstep. Dive into our rich chocolate cakes, cookies, and pastries.">
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo">Bake Delight</a>
+            <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li>
+                    <div class="cart-icon" onclick="openCart()">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+        <!-- The Dripping Chocolate Effect attached to the header -->
+        <div class="header-drip"></div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-slider">
+                <!-- Cookies -->
+                <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1499636136210-6f4ee915583e?q=80&w=1920&auto=format&fit=crop');"></div>
+                <!-- Pink Cake -->
+                <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1535141192574-5d4897c12636?q=80&w=1920&auto=format&fit=crop'); animation-delay: 5s;"></div>
+                <!-- Bread -->
+                <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&w=1920&auto=format&fit=crop'); animation-delay: 10s;"></div>
+            </div>
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1>Pure Chocolate Bliss</h1>
+                <p>Indulge in handcrafted, melt-in-your-mouth treats baked with love and premium cocoa. Your sweet escape awaits.</p>
+                <a href="#menu" class="btn">Explore Our Menu</a>
+            </div>
+        </section>
+
+        <section class="section" style="padding-top: 4rem; padding-bottom: 2rem;">
+            <div class="features">
+                <div class="feature-box">
+                    <i class="fas fa-leaf feature-icon"></i>
+                    <h3>Premium Ingredients</h3>
+                    <p>We use only the finest Belgian chocolate and organic ingredients.</p>
+                </div>
+                <div class="feature-box">
+                    <i class="fas fa-heart feature-icon"></i>
+                    <h3>Baked with Love</h3>
+                    <p>Every order is handcrafted in small batches for perfect taste.</p>
+                </div>
+                <div class="feature-box">
+                    <i class="fas fa-truck feature-icon"></i>
+                    <h3>Delivered Fresh</h3>
+                    <p>Fresh out of the oven and delivered directly to your doorstep.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Our Story Brief -->
+        <section class="section" id="story" style="background-color: rgba(210, 105, 30, 0.05); border-radius: 50px; margin: 2rem 5%;">
+            <div class="about-content" style="padding: 2rem;">
+                <div class="about-img">
+                    <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?q=80&w=800" alt="Bake Delight Story">
+                </div>
+                <div class="about-text">
+                    <h2 class="section-title" style="text-align: left; font-size: 2.5rem; margin-bottom: 1.5rem;">Our Sweet Story</h2>
+                    <p>Bake Delight started with a simple belief: that everyone deserves a moment of pure bliss. What began as a family tradition has grown into a premium home bakery dedicated to the art of chocolate.</p>
+                    <p>Every whisk, every fold, and every drizzle is done with a commitment to quality that you can taste in every bite. We don't just bake; we create memories.</p>
+                    <a href="about.html" class="btn">Read Our Full Story</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section category-portion" style="background: linear-gradient(135deg, #fff5f0 0%, #f8e8e0 100%); border-radius: 50px; margin: 2rem 5%;">
+            <h2 class="section-title no-underline">Chocolate Delights</h2>
+            <p style="text-align: center; margin-top: -2rem; margin-bottom: 3rem; color: var(--secondary-color); font-weight: 500;">Rich, dark, and utterly irresistible chocolate masterpieces.</p>
+            <div class="products-grid grid-3-col">
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=600" class="product-img" alt="Chocolate Cake">
+                    <div class="product-info">
+                        <h3 class="product-title">Premium Chocolate Cake</h3>
+                        <p class="product-price">$25.00</p>
+                        <button class="btn" onclick="addToCart('Premium Chocolate Cake', 25.00, 'https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=600')">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?q=80&w=600" class="product-img" alt="Chocolate Pastry">
+                    <div class="product-info">
+                        <h3 class="product-title">Rich Chocolate Pastry</h3>
+                        <p class="product-price">$5.00</p>
+                        <button class="btn" onclick="addToCart('Rich Chocolate Pastry', 5.00, 'https://images.unsplash.com/photo-1551024601-bec78aea704b?q=80&w=600')">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1618923850107-d1a234d7a73a?q=80&w=600" class="product-img" alt="Chocolate Biscuits">
+                    <div class="product-info">
+                        <h3 class="product-title">Chocolate Chip Biscuits</h3>
+                        <p class="product-price">$12.00</p>
+                        <button class="btn" onclick="addToCart('Chocolate Chip Biscuits', 12.00, 'https://images.unsplash.com/photo-1618923850107-d1a234d7a73a?q=80&w=600')">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1589367920969-ab8e0509a20a?q=80&w=600" class="product-img" alt="Chocolate Bread">
+                    <div class="product-info">
+                        <h3 class="product-title">Artisan Chocolate Bread</h3>
+                        <p class="product-price">$8.00</p>
+                        <button class="btn" onclick="addToCart('Artisan Chocolate Bread', 8.00, 'https://images.unsplash.com/photo-1589367920969-ab8e0509a20a?q=80&w=600')">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1576618148400-f54bed99fcfd?q=80&w=600" class="product-img" alt="Chocolate Cupcake">
+                    <div class="product-info">
+                        <h3 class="product-title">Gourmet Chocolate Cupcake</h3>
+                        <p class="product-price">$4.50</p>
+                        <button class="btn" onclick="addToCart('Gourmet Chocolate Cupcake', 4.50, 'https://images.unsplash.com/photo-1576618148400-f54bed99fcfd?q=80&w=600')">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?q=80&w=600" class="product-img" alt="Chocolate Cookies">
+                    <div class="product-info">
+                        <h3 class="product-title">Double Chunk Cookies</h3>
+                        <p class="product-price">$15.00</p>
+                        <button class="btn" onclick="addToCart('Double Chunk Cookies', 15.00, 'https://images.unsplash.com/photo-1499636136210-6f4ee915583e?q=80&w=600')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portion 2: Creamy Creations -->
+        <section class="section category-portion" style="background: linear-gradient(135deg, #ffffff 0%, #f0f7ff 100%); border-radius: 50px; margin: 2rem 5%;">
+            <h2 class="section-title">Creamy Creations</h2>
+            <p style="text-align: center; margin-top: -2rem; margin-bottom: 3rem; color: var(--secondary-color); font-weight: 500;">Velvety fresh cream and milky delights for a smooth escape.</p>
+            <div class="products-grid">
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1535141192574-5d4897c12636?q=80&w=600" class="product-img" alt="Fresh Cream Cake">
+                    <div class="product-info">
+                        <h3 class="product-title">Fresh Cream Cake</h3>
+                        <p class="product-price">$28.00</p>
+                        <button class="btn" onclick="addToCart('Fresh Cream Cake', 28.00, 'https://images.unsplash.com/photo-1535141192574-5d4897c12636?q=80&w=600')">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1464305795204-6f5bdee7351a?q=80&w=600" class="product-img" alt="Cream Pastry">
+                    <div class="product-info">
+                        <h3 class="product-title">Vanilla Cream Pastry</h3>
+                        <p class="product-price">$6.00</p>
+                        <button class="btn" onclick="addToCart('Vanilla Cream Pastry', 6.00, 'https://images.unsplash.com/photo-1464305795204-6f5bdee7351a?q=80&w=600')">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?q=80&w=600" class="product-img" alt="Milky Biscuits">
+                    <div class="product-info">
+                        <h3 class="product-title">Pure Milky Biscuits</h3>
+                        <p class="product-price">$10.00</p>
+                        <button class="btn" onclick="addToCart('Pure Milky Biscuits', 10.00, 'https://images.unsplash.com/photo-1558961363-fa8fdf82db35?q=80&w=600')">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1516054144188-f93951ee5833?q=80&w=600" class="product-img" alt="Milky Cake">
+                    <div class="product-info">
+                        <h3 class="product-title">Soft Milky Cake</h3>
+                        <p class="product-price">$22.00</p>
+                        <button class="btn" onclick="addToCart('Soft Milky Cake', 22.00, 'https://images.unsplash.com/photo-1516054144188-f93951ee5833?q=80&w=600')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portion 3: Dry & Nutty Treats -->
+        <section class="section category-portion" style="background: linear-gradient(135deg, #fff9f0 0%, #fff0d6 100%); border-radius: 50px; margin: 2rem 5%;">
+            <h2 class="section-title">Dry & Nutty Treats</h2>
+            <p style="text-align: center; margin-top: -2rem; margin-bottom: 3rem; color: var(--secondary-color); font-weight: 500;">Crunchy, honey-glazed, and perfectly baked dry delicacies.</p>
+            <div class="products-grid">
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1518133835848-5a476204092b?q=80&w=600" class="product-img" alt="Dry Cake">
+                    <div class="product-info">
+                        <h3 class="product-title">Classic Dry Cake</h3>
+                        <p class="product-price">$18.00</p>
+                        <button class="btn" onclick="addToCart('Classic Dry Cake', 18.00, 'https://images.unsplash.com/photo-1518133835848-5a476204092b?q=80&w=600')">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1582293041079-7814c2f12063?q=80&w=600" class="product-img" alt="Dry Fruit Cake">
+                    <div class="product-info">
+                        <h3 class="product-title">Dry Fruit Special</h3>
+                        <p class="product-price">$24.00</p>
+                        <button class="btn" onclick="addToCart('Dry Fruit Special', 24.00, 'https://images.unsplash.com/photo-1582293041079-7814c2f12063?q=80&w=600')">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1559181567-c3190cb9959b?q=80&w=600" class="product-img" alt="Honey Cake">
+                    <div class="product-info">
+                        <h3 class="product-title">Glazed Honey Cake</h3>
+                        <p class="product-price">$20.00</p>
+                        <button class="btn" onclick="addToCart('Glazed Honey Cake', 20.00, 'https://images.unsplash.com/photo-1559181567-c3190cb9959b?q=80&w=600')">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1459789034005-ba29c5783491?q=80&w=600" class="product-img" alt="Dry Biscuits">
+                    <div class="product-info">
+                        <h3 class="product-title">Crunchy Dry Biscuits</h3>
+                        <p class="product-price">$9.00</p>
+                        <button class="btn" onclick="addToCart('Crunchy Dry Biscuits', 9.00, 'https://images.unsplash.com/photo-1459789034005-ba29c5783491?q=80&w=600')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Featured Favorites -->
+        <section class="section">
+            <h2 class="section-title">Chef's Favorites</h2>
+            <div class="features">
+                <div class="feature-box" style="padding: 1rem; border-top: none; border-bottom: 5px solid var(--accent-color);">
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=600" style="width: 100%; height: 200px; object-fit: cover; border-radius: 15px; margin-bottom: 1rem;">
+                    <h3>Double Chocolate Cake</h3>
+                </div>
+                <div class="feature-box" style="padding: 1rem; border-top: none; border-bottom: 5px solid var(--accent-color);">
+                    <img src="https://images.unsplash.com/photo-1495147466023-ac5c588e2e40?q=80&w=600" style="width: 100%; height: 200px; object-fit: cover; border-radius: 15px; margin-bottom: 1rem;">
+                    <h3>Gourmet Pastries</h3>
+                </div>
+                <div class="feature-box" style="padding: 1rem; border-top: none; border-bottom: 5px solid var(--accent-color);">
+                    <img src="https://images.unsplash.com/photo-1618923850107-d1a234d7a73a?q=80&w=600" style="width: 100%; height: 200px; object-fit: cover; border-radius: 15px; margin-bottom: 1rem;">
+                    <h3>Sea Salt Cookies</h3>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: Product Menu -->
+        <section class="section" id="menu" style="padding-top: 2rem;">
+            <h2 class="section-title">Browse Our Menu</h2>
+            <div class="filters">
+                <button class="filter-btn active" data-filter="All">All Delights</button>
+                <button class="filter-btn" data-filter="Cakes">Rich Cakes</button>
+                <button class="filter-btn" data-filter="Cookies">Gourmet Cookies</button>
+                <button class="filter-btn" data-filter="Pastries">Fresh Pastries</button>
+            </div>
+            <div class="products-grid" id="allProductsGrid">
+                <!-- All Products dynamically inserted via JS -->
+            </div>
+        </section>
+
+        <!-- Section 7: Testimonials -->
+        <section class="section" style="background: var(--primary-color); color: #FFF; max-width: 100%; padding: 6rem 5%;">
+            <div style="max-width: 1200px; margin: 0 auto;">
+                <h2 class="section-title" style="color: #FFF;">What Our Customers Say</h2>
+                <div class="features">
+                    <div class="feature-box" style="background: rgba(255,255,255,0.1); border-top: none; color: #FFF;">
+                        <p style="font-style: italic; margin-bottom: 1rem;">"The Double Chocolate Cake was absolute perfection! It made our celebration so much more special."</p>
+                        <h4 style="color: var(--accent-color);">- Sarah J.</h4>
+                    </div>
+                    <div class="feature-box" style="background: rgba(255,255,255,0.1); border-top: none; color: #FFF;">
+                        <p style="font-style: italic; margin-bottom: 1rem;">"Fastest delivery and the cookies arrived warm! I can't recommend Bake Delight enough."</p>
+                        <h4 style="color: var(--accent-color);">- Mark T.</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 8: Gallery -->
+        <section class="section">
+            <h2 class="section-title">Our Bakery Gallery</h2>
+            <div class="products-grid" style="grid-template-columns: repeat(4, 1fr);">
+                <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?q=80&w=400" style="width: 100%; height: 200px; object-fit: cover; border-radius: 15px;">
+                <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&w=400" style="width: 100%; height: 200px; object-fit: cover; border-radius: 15px;">
+                <img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?q=80&w=400" style="width: 100%; height: 200px; object-fit: cover; border-radius: 15px;">
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=400" style="width: 100%; height: 200px; object-fit: cover; border-radius: 15px;">
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-drip"></div>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Bake Delight</h3>
+                <p>Handcrafted with love from our home kitchen to yours. Experience the magic of premium chocolate, rich ingredients, and pure passion.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul style="list-style: none; padding: 0;">
+                    <li style="margin-bottom: 0.5rem;"><a href="index.html" style="color: #FFEFE5; text-decoration: none; transition: color 0.3s;">Home</a></li>
+                    <li style="margin-bottom: 0.5rem;"><a href="about.html" style="color: #FFEFE5; text-decoration: none; transition: color 0.3s;">About Us</a></li>
+                    <li style="margin-bottom: 0.5rem;"><a href="products.html" style="color: #FFEFE5; text-decoration: none; transition: color 0.3s;">Products</a></li>
+                    <li style="margin-bottom: 0.5rem;"><a href="contact.html" style="color: #FFEFE5; text-decoration: none; transition: color 0.3s;">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Bake Delight. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Modal (Shared across pages) -->
+    <div id="cartModal" class="cart-modal">
+        <div class="cart-content">
+            <button id="closeCart" class="close-cart"><i class="fas fa-times"></i></button>
+            <h2>Your Cart</h2>
+            <div id="cartItems" class="cart-items">
+                <!-- Cart items go here -->
+            </div>
+            <div id="cartTotal" class="cart-total">Total: $0.00</div>
+            
+            <form id="checkoutForm" onsubmit="processCheckout(event)">
+                <div class="form-group">
+                    <label for="customerName">Name</label>
+                    <input type="text" id="customerName" required placeholder="Your full name">
+                </div>
+                <div class="form-group">
+                    <label for="customerPhone">Phone Number</label>
+                    <input type="tel" id="customerPhone" required placeholder="Your contact number">
+                </div>
+                <div class="form-group">
+                    <label for="deliveryTime">Delivery Date & Time (Requires 24hr Notice)</label>
+                    <input type="datetime-local" id="deliveryTime" required>
+                </div>
+                <button type="submit" class="btn" style="width: 100%;">Checkout via WhatsApp</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
